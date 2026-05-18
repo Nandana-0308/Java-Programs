@@ -1,0 +1,9 @@
+package collectionsss;
+
+public class map_ArrayDeque {
+
+	public static void main(String[] args) {
+		ArrayDeque
+	}
+
+}

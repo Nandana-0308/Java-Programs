@@ -1,0 +1,26 @@
+package interfacee;
+
+interface parent2{   // abstract layer
+	void add();
+	int add(int a,int b);
+}
+
+abstract class child2 implements parent2 {  // abstract layer 
+	public void add() {
+		System.out.println("hai from child2");
+	}
+	public int add(int a,int b) {
+		int res=a+b;
+		return res;
+		
+	}
+}
+
+
+// implementation layer 
+class concrete extends child2{
+	public static void main(String[] args) {
+		new concrete().add();
+		System.out.println(new.concrete().add(2,5));
+	}
+}

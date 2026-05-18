@@ -1,0 +1,13 @@
+package Stringg;
+
+public class stringBuffer {
+	public static void main(String[] args) {
+		//StringBuffer s="Hello"; this is not possible
+		String s1=new String("Hai");
+		//System.out.println(s.capacity());  ----- > it will not work 
+		
+		StringBuffer s2=new StringBuffer();
+		System.out.println(s2.length());
+		System.out.println(s2.capacity());
+	}
+}

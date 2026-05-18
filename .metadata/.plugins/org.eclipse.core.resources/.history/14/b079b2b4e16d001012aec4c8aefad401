@@ -1,0 +1,21 @@
+package exceptionHandlinggg;
+
+public class tast1 {
+
+	public static void main(String[] args) {
+		try
+		{
+			sub(10,0);
+		}
+		catch(ArithmeticException a) {
+			System.out.println("Handled");
+		}
+		
+	}
+	public static void sub(int a, int b) {
+		System.out.println(a/b);
+	}
+
+
+}
+1

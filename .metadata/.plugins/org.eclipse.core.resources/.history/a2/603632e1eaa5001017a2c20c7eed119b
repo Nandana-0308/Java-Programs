@@ -1,0 +1,25 @@
+package NumberPrograms.Oct_10_2025;
+
+import java.util.Scanner;
+
+public class Xylem_Phloem {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+
+		System.out.println("Enter the number : ");
+		int n = sc.nextInt();
+
+		int firstDigit = 0, lastDigit = 0;
+		int innerSum = 0, outerSum = 0;
+
+		lastDigit = n % 10;
+		n /= 10;
+		for (int i = n; i > 10;i/=10) { // i>10 -- to avoid the first digit to store it in the 'firstDigit'
+			int rem=i%10;
+			innerSum+=rem;
+			
+		}
+		
+
+	}
+}

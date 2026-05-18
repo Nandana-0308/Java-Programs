@@ -1,0 +1,27 @@
+package Nov_05_2025_Test;
+
+public class HappyNumber_Range {
+
+	public static void main(String[] args) {
+
+		for (int i = 1; i <= 500; i++) {
+			int n = i;
+			while (true) {
+				int sum = 0;
+				while (n > 0) {
+					int rem = n % 10;
+					int sq = rem * rem;
+					sum += sq;
+					n /= 10;
+				}
+				System.out.print(sum + " -> ");
+				if (sum == 1) {
+					System.out.println("Happy Number ");
+					break;
+				}
+			}
+		}
+
+	}
+
+}

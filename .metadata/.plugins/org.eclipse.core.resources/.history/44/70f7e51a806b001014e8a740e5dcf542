@@ -1,0 +1,29 @@
+package Stringg;
+
+public class stringMethods {
+	public static void main(String[] args) {
+		String s1="Hai";
+		String s2="Bye";
+		System.out.println("Length of s1 " +s1.length() + ", Length of s2 " + s2.length());
+		System.out.println("Concatate s1 and s2 :" + s1.concat(s2));
+		
+		 s1="Hello Word"; // the s1 will be rewrite , whenever we rewrite the variable it will create an new object and reference will be stored to that perticular varriable 
+		 // for example initially- String  s1 = "Hai" have the  object reference 0x1 in s1  , but when s1= "Hello Word" -  a new object will be created with reference 0x2 , and this object reference 
+		 //will be given into the String s1 variable  and the old connection between the s1 and the first object reference 0x1 will be distroyed .
+		System.out.println("The 4th letter  in s1 :" + s1.charAt(2));
+		
+		s2="He";
+		String s3="ord";
+		System.out.println(s1.startsWith(s2));
+		System.out.println(s1.startsWith(s3));
+		
+		System.out.println(s1.endsWith(s3));
+		System.out.println(s1.endsWith(s2));
+		
+		s1="HaiIII woRLd";
+		System.out.println("String in Uppercase :" + s1.toUpperCase());
+		System.out.println("String in LowerCase :" + s1.toLowerCase());
+		
+		System.out.println("index of s1 :" +s1.indexOf(4));
+	}
+}

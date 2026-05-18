@@ -1,0 +1,19 @@
+package collectionsss;
+
+import java.util.ArrayDeque;
+
+public class map_ArrayDeque {
+
+	public static void main(String[] args) {
+		ArrayDeque a=new ArrayDeque();
+		a.add(10);
+		a.add(40);
+		a.add(50);
+		a.add(80);
+		
+		a.offer(23);
+		
+		System.out.println(a);
+	}
+
+}

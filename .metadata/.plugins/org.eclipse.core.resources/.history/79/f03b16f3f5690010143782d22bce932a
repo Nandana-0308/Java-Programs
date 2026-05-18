@@ -1,0 +1,10 @@
+package Stringg;
+
+public class stringChar {
+	public static void main(String[] args) {
+		char[] c= {'d','i','n','g','a'};
+		String s=new String(c);
+		System.out.println(c); //dinga
+		System.out.println(s); //dinga
+	}
+}

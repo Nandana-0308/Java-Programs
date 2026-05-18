@@ -1,0 +1,19 @@
+package Nov_05_2025_Test;
+
+public class HappyNumber_Range {
+
+	public static void main(String[] args) {
+
+		for (int i = 1; i <= 500; i++) {
+			int d = i; int sq=0;
+			while (true) {
+				int rem = d % 10;
+				 sq = rem * rem;
+				d /= 10;
+
+			}
+		}
+
+	}
+
+}

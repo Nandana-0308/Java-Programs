@@ -1,0 +1,18 @@
+import java.util.ArrayList;
+package collectionsss;
+
+public class employee {
+	int no;
+	String name;
+	double sal;
+	public employee(int no, String name, double sal) {
+		super();
+		this.no = no;
+		this.name = name;
+		this.sal = sal;
+	}
+	
+
+}
+}
+

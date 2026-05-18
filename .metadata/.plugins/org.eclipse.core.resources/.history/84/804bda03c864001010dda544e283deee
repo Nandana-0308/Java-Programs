@@ -1,0 +1,6 @@
+package polymorphism;
+
+public class parent {
+		static String name="Parent";
+	
+}

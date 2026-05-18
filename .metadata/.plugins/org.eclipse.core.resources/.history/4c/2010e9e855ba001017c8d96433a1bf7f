@@ -1,0 +1,36 @@
+package Nov_05_2025_Test;
+
+import java.util.Scanner;
+
+public class Armstrong {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int sum = 0;
+		System.out.println("Enter the number : ");
+		int num = sc.nextInt();
+		int n = num;
+
+		int c = 0;
+		while (n > 0) {
+			n /= 10;
+			c++;
+		}
+
+		for (int i = 0; i < c; i++) {
+			n %= 10;
+			System.out.println(n);
+			int pow = 1;
+			for (int j = 0; j < c; j++) {
+				pow *= n;
+			}
+			System.out.println(n + " -> " + pow);
+			sum += pow;
+			System.out.println(sum);
+		}
+		if (sum == num)
+			System.out.println(num + " is Armstrong number ");
+		else
+			System.out.println(num + " is not Armstrong number ");
+
+	}
+}

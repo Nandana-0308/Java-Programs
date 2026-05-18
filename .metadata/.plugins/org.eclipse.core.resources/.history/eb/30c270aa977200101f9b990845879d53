@@ -1,0 +1,19 @@
+package collectionsss;
+
+import java.util.Stack;
+
+public class Stack_first {
+
+	public static void main(String[] args) {
+		Stack s=new Stack();
+		s.add(30);
+		s.add(120);
+		s.add(100);
+		s.add(60);
+		s.add(400);
+		System.out.println(s.push("hai"));
+		
+
+	}
+
+}

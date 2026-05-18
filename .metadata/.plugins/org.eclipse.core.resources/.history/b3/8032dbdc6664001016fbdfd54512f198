@@ -1,0 +1,10 @@
+package relationship;
+
+public class Is_A_relationship {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

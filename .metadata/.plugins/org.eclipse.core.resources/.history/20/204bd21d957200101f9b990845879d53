@@ -1,0 +1,7 @@
+package collectionsss;
+import
+public class Vector_first {
+	public static void main(String[] args) {
+		
+	}
+}
